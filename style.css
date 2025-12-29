@@ -1,0 +1,204 @@
+@import url('https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&family=Lora:ital,wght@0,400..700;1,400..700&family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Oswald:wght@200..700&display=swap');
+
+
+
+* {
+
+    padding: 0;
+    margin: 0;
+    font-family: "Mulish", sans-serif;
+}
+
+.container {
+    max-width: 90%;
+    margin: auto;
+}
+
+ul {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 46px;
+}
+
+.coin {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px 0;
+}
+
+
+.text {
+    max-width: 421px;
+    font-size: 45px;
+    font-weight: 700;
+}
+
+.desc {
+    margin: 30px 0;
+}
+
+
+.button {
+    background-color: #744b53;
+    border: none;
+    padding: 14px 37px;
+    color: white;
+    border-radius: 15px;
+
+}
+
+h2 {
+    text-align: center;
+}
+
+.title {
+    color: #7D7987;
+    text-align: center;
+    padding: 25px;
+}
+
+.cards {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: #E7E7E7;
+    color: black;
+    border-radius: 20px;
+    width: 280px;
+    padding: 68px 38px;
+    height: 230px;
+}
+
+.card:hover {
+    cursor: pointer;
+    background: #5A98F2;
+    color: white;
+    transition: 0.3s ease-in-out;
+    transform: scale(0.9);
+}
+
+.search {
+    padding-top: 40px;
+    font-size: 24px;
+    font-weight: 700;
+    padding-bottom: 10px;
+}
+
+.left button:hover {
+    cursor: pointer;
+    background: #000;
+    color: rgb(206, 205, 205);
+    transition: 0.3s ease-in-out;
+    transform: scale(0.9);
+}
+
+.boxses button:hover {
+    cursor: pointer;
+    background: #000;
+    color: white;
+    transition: 0.3s ease-in-out;
+    transform: scale(0.9);
+}
+
+
+h1 {
+    text-align: center;
+}
+
+.boxs {
+    display: flex;
+}
+
+.boxses {
+    padding: 100px;
+    font-size: 19px;
+}
+
+.opis {
+    padding: 50px 0;
+}
+
+.h1 {
+    padding: 76px;
+}
+
+.imges {
+    display: flex;
+    gap: 15px;
+}
+
+h3 {
+    text-align: center;
+}
+
+.texts {
+    padding: 30px;
+}
+
+.descs {
+    padding: 18px 0;
+    color: rgb(174, 180, 180);
+}
+
+.ada {
+    font-size: 21px;
+    font-weight: 700;
+}
+
+.btn {
+    background: transparent;
+    padding: 16px 65px;
+    border-radius: 55px;
+    border: 3px solid #5A98F2;
+    color: #5A98F2;
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.btns {
+    text-align: center;
+    padding-top: 43px;
+    padding-bottom: 230px;
+}
+
+.footer-content {
+    padding: 100px 0;
+    color: white;
+    background: #5A98F2;
+}
+
+.footer1 p {
+    max-width: 386px;
+    padding: 17px 0;
+    font-size: 15px;
+}
+
+.footer-card{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.footer-title{
+    font-size: 20px;
+    font-weight: 700;
+    color: rgb(1, 1, 1);
+}
+
+.img:hover{
+    background: #000;
+    color: white;
+    transform: scale(0.9);
+    transition: 0.3s ease-in-out;
+}
